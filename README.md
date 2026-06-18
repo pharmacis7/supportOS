@@ -3,9 +3,8 @@
 An AI-powered customer-support operator. It reads incoming tickets, decides
 whether it can safely auto-resolve them with a tiered LLM escalation ladder
 (Gemini) grounded in a knowledge base (RAG), and escalates anything risky or
-low-confidence to a human — tracking cost, accuracy, and ROI in real time.
+low-confidence to a human, tracking cost, accuracy, and ROI in real time.
 
-See [`PROJECT_DEEP_DIVE.md`](PROJECT_DEEP_DIVE.md) for the full architecture walkthrough.
 
 ## Stack
 
